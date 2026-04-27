@@ -1,0 +1,16 @@
+{
+  "name": "net.essentials.eventmanagement",
+  "displayName": "Event Management",
+  "version": "1.0.2",
+  "unity": "2019.2",
+  "keywords": [
+    "essentials",
+    "agile",
+    "event",
+    "events"
+  ],
+  "category": "Utils",
+  "author": {
+    "name": "Essentials"
+  }
+}
